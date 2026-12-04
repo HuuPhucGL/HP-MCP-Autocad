@@ -31,6 +31,25 @@ Chi tiết: [CHANGELOG.md](CHANGELOG.md).
 
 Chế độ ezdxf (không cần AutoCAD) chạy được trên mọi hệ điều hành.
 
+## Cài nhanh cho Antigravity (dán link vào ô chat)
+
+Mở Antigravity, dán vào ô chat:
+
+```text
+https://github.com/HuuPhucGL/HP-MCP-Autocad
+Cài MCP này cho tôi theo file CAI-CHO-ANTIGRAVITY.md
+```
+
+Antigravity sẽ chạy `cai-antigravity.ps1`:
+- Tải repo vào `C:\HP-MCP-Autocad` và cài thư viện.
+- Sao lưu rồi thêm mục `hp-mcp-autocad` vào `%USERPROFILE%\.gemini\config\mcp_config.json`. Các MCP khác giữ nguyên.
+
+Bạn tự làm 2 việc:
+- Trong AutoCAD: nạp `lisp-code/mcp_dispatch.lsp` bằng `APPLOAD`.
+- Trong Antigravity: bấm Refresh ở **Manage MCP Servers**.
+
+Chi tiết: [CAI-CHO-ANTIGRAVITY.md](CAI-CHO-ANTIGRAVITY.md).
+
 ## Cài đặt
 
 ### 1. Tải mã và cài thư viện
